@@ -1,0 +1,25 @@
+{
+  "name": "asciidoc-simple",
+  "version": "1.0.0",
+  "description": "一个简单的AsciiDoc文档工程模板，使用Asciidoctor.js构建",
+  "main": "index.js",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "preview": "node scripts/preview.js"
+  },
+  "keywords": [
+    "asciidoc",
+    "asciidoctor",
+    "documentation",
+    "html",
+    "javascript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@asciidoctor/core": "^3.0.4"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
